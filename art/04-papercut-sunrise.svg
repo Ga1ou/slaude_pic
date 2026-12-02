@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+  <title id="t">剪紙日出</title>
+  <desc id="d">Layered paper cut style: a sun rising behind five layers of mountain ridges, each casting a soft shadow.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="800" height="600" rx="32"/></clipPath>
+    <filter id="lift" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#2A2350" flood-opacity="0.28"/></filter>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="600" fill="#FFF1DC"/>
+    <circle cx="400" cy="300" r="240" fill="#FFE2B8"/>
+    <circle cx="400" cy="300" r="170" fill="#FFD08A" filter="url(#lift)"/>
+    <circle cx="400" cy="300" r="104" fill="#FF9E6B" filter="url(#lift)"/>
+    <g fill="#FFFFFF" filter="url(#lift)"><ellipse cx="170" cy="150" rx="70" ry="22"/><ellipse cx="156" cy="134" rx="40" ry="26"/></g><g fill="#FFFFFF" filter="url(#lift)"><ellipse cx="650" cy="210" rx="70" ry="22"/><ellipse cx="636" cy="194" rx="40" ry="26"/></g><path d="M520 120 q10 -12 20 0 q10 -12 20 0" fill="none" stroke="#7C4A82" stroke-width="4" stroke-linecap="round"/><path d="M580 90 q10 -12 20 0 q10 -12 20 0" fill="none" stroke="#7C4A82" stroke-width="4" stroke-linecap="round"/><path d="M470 170 q10 -12 20 0 q10 -12 20 0" fill="none" stroke="#7C4A82" stroke-width="4" stroke-linecap="round"/><path d="M0 600 L0 330 L0 235 L89 240 L178 316 L267 324 L356 277 L444 238 L533 307 L622 276 L711 238 L800 303 L800 600 Z" fill="#F7C9A9" filter="url(#lift)"/><path d="M0 600 L0 390 L0 360 L100 363 L200 377 L300 283 L400 257 L500 363 L600 378 L700 362 L800 347 L800 600 Z" fill="#EE9C7D" filter="url(#lift)"/><path d="M0 600 L0 450 L0 362 L80 436 L160 395 L240 400 L320 438 L400 443 L480 376 L560 329 L640 419 L720 423 L800 403 L800 600 Z" fill="#C9667A" filter="url(#lift)"/><path d="M0 600 L0 500 L0 490 L89 491 L178 469 L267 456 L356 489 L444 432 L533 404 L622 477 L711 496 L800 475 L800 600 Z" fill="#7C4A82" filter="url(#lift)"/><path d="M0 600 L0 560 L0 540 L73 462 L145 482 L218 551 L291 541 L364 538 L436 540 L509 552 L582 486 L655 460 L727 538 L800 552 L800 600 Z" fill="#3F3567" filter="url(#lift)"/><path d="M60 600 l0 -120 l-40 120 z M60 600 l0 -120 l40 120 z" fill="#2A2350"/><path d="M110 600 l0 -90 l-30 90 z M110 600 l0 -90 l30 90 z" fill="#2A2350"/><path d="M160 600 l0 -140 l-46 140 z M160 600 l0 -140 l46 140 z" fill="#2A2350"/><path d="M640 600 l0 -110 l-36 110 z M640 600 l0 -110 l36 110 z" fill="#2A2350"/><path d="M700 600 l0 -150 l-50 150 z M700 600 l0 -150 l50 150 z" fill="#2A2350"/><path d="M752 600 l0 -100 l-33 100 z M752 600 l0 -100 l33 100 z" fill="#2A2350"/><path d="M590 600 l0 -80 l-26 80 z M590 600 l0 -80 l26 80 z" fill="#2A2350"/>
+    <text x="56" y="76" font-family="Georgia, 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif" font-size="40" font-weight="700" fill="#3F3567">日出</text>
+    <text x="58" y="106" font-family="'Helvetica Neue', Arial, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif" font-size="18" fill="#7C4A82">一層一層疊起來的山</text>
+  </g>
+</svg>

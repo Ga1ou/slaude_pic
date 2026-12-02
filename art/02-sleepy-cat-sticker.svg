@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+  <title id="t">午睡貓咪貼紙</title>
+  <desc id="d">Kawaii sticker style: a round white cat asleep on a cushion, drawn with thick outlines and a white sticker border.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="800" height="600" rx="32"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="600" fill="#FFC2D4"/>
+    <circle cx="60" cy="50" r="9" fill="#FFD9E4"/><circle cx="156" cy="50" r="9" fill="#FFD9E4"/><circle cx="252" cy="50" r="9" fill="#FFD9E4"/><circle cx="348" cy="50" r="9" fill="#FFD9E4"/><circle cx="444" cy="50" r="9" fill="#FFD9E4"/><circle cx="540" cy="50" r="9" fill="#FFD9E4"/><circle cx="636" cy="50" r="9" fill="#FFD9E4"/><circle cx="732" cy="50" r="9" fill="#FFD9E4"/><circle cx="828" cy="50" r="9" fill="#FFD9E4"/><circle cx="108" cy="134" r="9" fill="#FFD9E4"/><circle cx="204" cy="134" r="9" fill="#FFD9E4"/><circle cx="300" cy="134" r="9" fill="#FFD9E4"/><circle cx="396" cy="134" r="9" fill="#FFD9E4"/><circle cx="492" cy="134" r="9" fill="#FFD9E4"/><circle cx="588" cy="134" r="9" fill="#FFD9E4"/><circle cx="684" cy="134" r="9" fill="#FFD9E4"/><circle cx="780" cy="134" r="9" fill="#FFD9E4"/><circle cx="876" cy="134" r="9" fill="#FFD9E4"/><circle cx="60" cy="218" r="9" fill="#FFD9E4"/><circle cx="156" cy="218" r="9" fill="#FFD9E4"/><circle cx="252" cy="218" r="9" fill="#FFD9E4"/><circle cx="348" cy="218" r="9" fill="#FFD9E4"/><circle cx="444" cy="218" r="9" fill="#FFD9E4"/><circle cx="540" cy="218" r="9" fill="#FFD9E4"/><circle cx="636" cy="218" r="9" fill="#FFD9E4"/><circle cx="732" cy="218" r="9" fill="#FFD9E4"/><circle cx="828" cy="218" r="9" fill="#FFD9E4"/><circle cx="108" cy="302" r="9" fill="#FFD9E4"/><circle cx="204" cy="302" r="9" fill="#FFD9E4"/><circle cx="300" cy="302" r="9" fill="#FFD9E4"/><circle cx="396" cy="302" r="9" fill="#FFD9E4"/><circle cx="492" cy="302" r="9" fill="#FFD9E4"/><circle cx="588" cy="302" r="9" fill="#FFD9E4"/><circle cx="684" cy="302" r="9" fill="#FFD9E4"/><circle cx="780" cy="302" r="9" fill="#FFD9E4"/><circle cx="876" cy="302" r="9" fill="#FFD9E4"/><circle cx="60" cy="386" r="9" fill="#FFD9E4"/><circle cx="156" cy="386" r="9" fill="#FFD9E4"/><circle cx="252" cy="386" r="9" fill="#FFD9E4"/><circle cx="348" cy="386" r="9" fill="#FFD9E4"/><circle cx="444" cy="386" r="9" fill="#FFD9E4"/><circle cx="540" cy="386" r="9" fill="#FFD9E4"/><circle cx="636" cy="386" r="9" fill="#FFD9E4"/><circle cx="732" cy="386" r="9" fill="#FFD9E4"/><circle cx="828" cy="386" r="9" fill="#FFD9E4"/><circle cx="108" cy="470" r="9" fill="#FFD9E4"/><circle cx="204" cy="470" r="9" fill="#FFD9E4"/><circle cx="300" cy="470" r="9" fill="#FFD9E4"/><circle cx="396" cy="470" r="9" fill="#FFD9E4"/><circle cx="492" cy="470" r="9" fill="#FFD9E4"/><circle cx="588" cy="470" r="9" fill="#FFD9E4"/><circle cx="684" cy="470" r="9" fill="#FFD9E4"/><circle cx="780" cy="470" r="9" fill="#FFD9E4"/><circle cx="876" cy="470" r="9" fill="#FFD9E4"/><circle cx="60" cy="554" r="9" fill="#FFD9E4"/><circle cx="156" cy="554" r="9" fill="#FFD9E4"/><circle cx="252" cy="554" r="9" fill="#FFD9E4"/><circle cx="348" cy="554" r="9" fill="#FFD9E4"/><circle cx="444" cy="554" r="9" fill="#FFD9E4"/><circle cx="540" cy="554" r="9" fill="#FFD9E4"/><circle cx="636" cy="554" r="9" fill="#FFD9E4"/><circle cx="732" cy="554" r="9" fill="#FFD9E4"/><circle cx="828" cy="554" r="9" fill="#FFD9E4"/>
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="34">
+        <ellipse cx="400" cy="470" rx="230" ry="56"/>
+        <path d="M250 380 C 230 250, 330 190, 400 190 C 470 190, 570 250, 550 380 C 545 440, 480 470, 400 470 C 320 470, 255 440, 250 380 Z"/>
+        <path d="M300 250 L286 160 L372 214 Z"/><path d="M500 250 L514 160 L428 214 Z"/>
+        <path d="M540 420 C 620 430, 640 350, 590 330"/>
+      </g>
+      <ellipse cx="400" cy="474" rx="230" ry="56" fill="#9AD5C6" stroke="#4A3B4F" stroke-width="8"/>
+      <path d="M210 468 q190 50 380 0" fill="none" stroke="#4A3B4F" stroke-width="6" opacity="0.35"/>
+      <path d="M540 420 C 620 430, 640 350, 590 330" fill="none" stroke="#4A3B4F" stroke-width="30"/>
+      <path d="M540 420 C 620 430, 640 350, 590 330" fill="none" stroke="#FFF7EC" stroke-width="16"/>
+      <path d="M300 250 L286 160 L372 214 Z" fill="#FFF7EC" stroke="#4A3B4F" stroke-width="8"/>
+      <path d="M500 250 L514 160 L428 214 Z" fill="#FFF7EC" stroke="#4A3B4F" stroke-width="8"/>
+      <path d="M304 226 L298 186 L338 212 Z" fill="#FFB3C7"/><path d="M496 226 L502 186 L462 212 Z" fill="#FFB3C7"/>
+      <path d="M250 380 C 230 250, 330 190, 400 190 C 470 190, 570 250, 550 380 C 545 440, 480 470, 400 470 C 320 470, 255 440, 250 380 Z" fill="#FFF7EC" stroke="#4A3B4F" stroke-width="8"/>
+      <path d="M330 232 q30 -34 60 -30" fill="none" stroke="#F4C989" stroke-width="22"/>
+      <path d="M316 330 q22 20 44 0" fill="none" stroke="#4A3B4F" stroke-width="8"/>
+      <path d="M440 330 q22 20 44 0" fill="none" stroke="#4A3B4F" stroke-width="8"/>
+      <path d="M388 356 q12 12 24 0" fill="#FF8FAB" stroke="#4A3B4F" stroke-width="6"/>
+      <path d="M400 366 q-14 16 -28 4 M400 366 q14 16 28 4" fill="none" stroke="#4A3B4F" stroke-width="6"/>
+      <ellipse cx="296" cy="366" rx="20" ry="12" fill="#FF8FAB" opacity="0.75"/>
+      <ellipse cx="504" cy="366" rx="20" ry="12" fill="#FF8FAB" opacity="0.75"/>
+      <ellipse cx="350" cy="452" rx="34" ry="20" fill="#FFF7EC" stroke="#4A3B4F" stroke-width="8"/>
+      <ellipse cx="450" cy="452" rx="34" ry="20" fill="#FFF7EC" stroke="#4A3B4F" stroke-width="8"/>
+    </g>
+    <path d="M150 130 l5 12 l13 1 l-10 9 l3 13 l-11 -7 l-11 7 l3 -13 l-10 -9 l13 -1 z" fill="#FFE38A" stroke="#4A3B4F" stroke-width="4" stroke-linejoin="round"/><path d="M660 150 l5 12 l13 1 l-10 9 l3 13 l-11 -7 l-11 7 l3 -13 l-10 -9 l13 -1 z" fill="#B8E6D0" stroke="#4A3B4F" stroke-width="4" stroke-linejoin="round"/><path d="M120 420 l5 12 l13 1 l-10 9 l3 13 l-11 -7 l-11 7 l3 -13 l-10 -9 l13 -1 z" fill="#C9D8FF" stroke="#4A3B4F" stroke-width="4" stroke-linejoin="round"/><path d="M690 430 l5 12 l13 1 l-10 9 l3 13 l-11 -7 l-11 7 l3 -13 l-10 -9 l13 -1 z" fill="#FFE38A" stroke="#4A3B4F" stroke-width="4" stroke-linejoin="round"/>
+    <g font-family="'Arial Rounded MT Bold', 'Varela Round', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-weight="700" fill="#4A3B4F">
+      <text x="560" y="210" font-size="34">Z</text><text x="592" y="174" font-size="46">Z</text><text x="634" y="128" font-size="60">Z</text>
+    </g>
+    <text x="400" y="566" text-anchor="middle" font-family="'Arial Rounded MT Bold', 'Varela Round', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif" font-size="30" font-weight="700" fill="#4A3B4F">午睡中，請勿打擾</text>
+  </g>
+</svg>

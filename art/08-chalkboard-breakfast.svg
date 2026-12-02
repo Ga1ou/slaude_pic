@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+  <title id="t">黑板早餐店</title>
+  <desc id="d">Chalkboard style: chalk doodles of a fried egg, a cup of soy milk and an egg crepe roll, with a hand-written breakfast menu.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="800" height="600" rx="32"/></clipPath>
+    <filter id="chalk" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.2"/></filter>
+    <filter id="dust"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="3" seed="8"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -0.4"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="600" fill="#8A5A34"/>
+    <rect x="22" y="22" width="756" height="556" rx="18" fill="#2F4A3C"/>
+    <rect x="22" y="22" width="756" height="556" rx="18" fill="#FFFFFF" opacity="0.04" filter="url(#dust)"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#chalk)">
+      <text x="400" y="110" text-anchor="middle" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Noto Sans TC', 'Microsoft JhengHei', cursive" font-size="64" font-weight="700" fill="#FFF8E7" stroke="none">早安 · 早餐店</text>
+      <path d="M150 132 q250 18 500 0" stroke="#FFD166" stroke-width="5"/>
+      <!-- fried egg -->
+      <path d="M120 300 c-30 -50 30 -100 80 -80 c40 -40 110 -10 100 40 c40 30 10 90 -40 80 c-30 40 -100 30 -100 -10 c-40 10 -60 -10 -40 -30 z" stroke="#FFF8E7" stroke-width="6"/>
+      <circle cx="205" cy="290" r="34" stroke="#FFD166" stroke-width="6" fill="#FFD166" fill-opacity="0.35"/>
+      <path d="M186 284 q0 0 0 0 M224 284 q0 0 0 0" stroke="#FFF8E7" stroke-width="9"/>
+      <path d="M194 302 q11 10 22 0" stroke="#FFF8E7" stroke-width="5"/>
+      <!-- soy milk -->
+      <path d="M356 220 h108 l-14 150 h-80 z" stroke="#FFF8E7" stroke-width="6"/>
+      <path d="M350 220 h120" stroke="#A8E6CF" stroke-width="9"/>
+      <path d="M430 220 l22 -64" stroke="#FF9DBB" stroke-width="7"/>
+      <path d="M368 262 h84" stroke="#FFF8E7" stroke-width="4" stroke-dasharray="2 12"/>
+      <path d="M392 300 q0 0 0 0 M428 300 q0 0 0 0" stroke="#FFF8E7" stroke-width="9"/>
+      <path d="M400 320 q10 9 20 0" stroke="#FFF8E7" stroke-width="5"/>
+      <!-- egg crepe roll -->
+      <path d="M540 250 q90 -40 170 0 q20 50 0 100 q-80 40 -170 0 q-20 -50 0 -100 z" stroke="#FFD166" stroke-width="6"/>
+      <path d="M560 262 q70 -28 130 0 M556 300 q70 28 140 0 M560 338 q70 26 130 0" stroke="#FFF8E7" stroke-width="4"/>
+      <path d="M604 296 q0 0 0 0 M646 296 q0 0 0 0" stroke="#FFF8E7" stroke-width="9"/>
+      <path d="M614 316 q11 10 22 0" stroke="#FFF8E7" stroke-width="5"/>
+      <path d="M590 240 q-10 -20 0 -36 M630 232 q-10 -20 0 -36 M670 240 q-10 -20 0 -36" stroke="#A8E6CF" stroke-width="5"/>
+    </g>
+    <g font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Noto Sans TC', 'Microsoft JhengHei', cursive" fill="#FFF8E7" filter="url(#chalk)" font-size="26">
+      <text x="205" y="412" text-anchor="middle">荷包蛋</text><text x="410" y="412" text-anchor="middle">冰豆漿</text><text x="625" y="412" text-anchor="middle">蛋餅</text>
+      <text x="205" y="446" text-anchor="middle" fill="#FFD166">$15</text><text x="410" y="446" text-anchor="middle" fill="#FFD166">$20</text><text x="625" y="446" text-anchor="middle" fill="#FFD166">$30</text>
+      <text x="400" y="520" text-anchor="middle" font-size="30" fill="#A8E6CF">★ 今日特餐：蛋餅 + 豆漿 $45 ★</text>
+    </g>
+    <rect x="300" y="556" width="200" height="16" rx="6" fill="#6E4526"/>
+    <rect x="320" y="548" width="60" height="12" rx="4" fill="#FFF8E7"/><rect x="392" y="548" width="44" height="12" rx="4" fill="#FF9DBB"/>
+  </g>
+</svg>

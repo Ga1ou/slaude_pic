@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="t d">
+  <title id="t">蠟筆雨天青蛙</title>
+  <desc id="d">Crayon drawing style: a happy green frog sitting under a big leaf in the rain, coloured with rough crayon strokes.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="800" height="600" rx="32"/></clipPath>
+    <filter id="wax" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="5" result="wob"/><feDisplacementMap in="SourceGraphic" in2="wob" scale="9" result="d"/><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="11" result="grain"/><feColorMatrix in="grain" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -4 2.95" result="holes"/><feComposite in="d" in2="holes" operator="in"/></filter>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="800" height="600" fill="#FFFBEF"/>
+    <g filter="url(#wax)">
+      <g opacity="0.9"><path d="M90 60 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M170 130 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M260 50 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M330 150 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M520 60 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M600 150 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M690 80 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M740 190 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M120 260 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M680 300 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M60 380 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M730 420 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M200 330 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/><path d="M610 400 l-10 34" stroke="#7FB6E6" stroke-width="6" stroke-linecap="round"/></g>
+      <path d="M40 470 Q400 430 760 470 V600 H40 Z" fill="#BFE6F5"/>
+      <ellipse cx="150" cy="520" rx="60" ry="15" fill="none" stroke="#7FB6E6" stroke-width="5"/><ellipse cx="150" cy="520" rx="34" ry="8" fill="none" stroke="#7FB6E6" stroke-width="5"/><ellipse cx="660" cy="536" rx="70" ry="17" fill="none" stroke="#7FB6E6" stroke-width="5"/><ellipse cx="660" cy="536" rx="40" ry="10" fill="none" stroke="#7FB6E6" stroke-width="5"/><ellipse cx="420" cy="560" rx="46" ry="11" fill="none" stroke="#7FB6E6" stroke-width="5"/>
+      <!-- leaf umbrella -->
+      <path d="M408 420 C 400 300, 420 220, 470 150" fill="none" stroke="#3E8E4E" stroke-width="12" stroke-linecap="round"/>
+      <path d="M470 150 C 300 60, 150 150, 130 260 C 260 220, 380 230, 470 150 Z" fill="#6CC070" stroke="#3E8E4E" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M470 150 C 560 70, 690 110, 700 220 C 620 190, 540 190, 470 150 Z" fill="#8AD489" stroke="#3E8E4E" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M470 150 C 380 150, 260 190, 180 240 M470 150 C 540 150, 620 170, 670 200" fill="none" stroke="#3E8E4E" stroke-width="5" stroke-linecap="round"/>
+      <!-- frog -->
+      <ellipse cx="330" cy="470" rx="130" ry="96" fill="#8AD489" stroke="#2F7A3F" stroke-width="8"/>
+      <ellipse cx="330" cy="500" rx="78" ry="54" fill="#E9F8C9"/>
+      <circle cx="270" cy="366" r="44" fill="#8AD489" stroke="#2F7A3F" stroke-width="8"/>
+      <circle cx="390" cy="366" r="44" fill="#8AD489" stroke="#2F7A3F" stroke-width="8"/>
+      <circle cx="270" cy="366" r="24" fill="#FFFFFF"/><circle cx="390" cy="366" r="24" fill="#FFFFFF"/>
+      <circle cx="276" cy="370" r="12" fill="#2B2B2B"/><circle cx="396" cy="370" r="12" fill="#2B2B2B"/>
+      <circle cx="280" cy="365" r="4" fill="#FFFFFF"/><circle cx="400" cy="365" r="4" fill="#FFFFFF"/>
+      <path d="M270 440 Q330 500 390 440" fill="none" stroke="#2F7A3F" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="236" cy="446" rx="22" ry="13" fill="#FF9DBB" opacity="0.8"/><ellipse cx="424" cy="446" rx="22" ry="13" fill="#FF9DBB" opacity="0.8"/>
+      <path d="M214 540 q-40 20 -64 6 M446 540 q40 20 64 6" fill="none" stroke="#2F7A3F" stroke-width="12" stroke-linecap="round"/>
+      <path d="M150 546 l-22 -8 M150 546 l-24 6 M150 546 l-16 18 M510 546 l22 -8 M510 546 l24 6 M510 546 l16 18" stroke="#2F7A3F" stroke-width="8" stroke-linecap="round"/>
+      <!-- crayon hatching on top of the fills -->
+      <g fill="none" stroke-linecap="round" opacity="0.35">
+        <path d="M230 430 l60 -40 M240 470 l100 -70 M250 520 l150 -110 M300 540 l130 -96 M360 546 l80 -60" stroke="#2F7A3F" stroke-width="6"/>
+        <path d="M190 220 l90 -60 M240 220 l110 -70 M320 210 l100 -56 M520 170 l90 -40 M580 190 l80 -30" stroke="#2F7A3F" stroke-width="6"/>
+        <path d="M80 500 l60 -20 M200 560 l120 -30 M500 520 l120 -30 M620 580 l110 -30" stroke="#4E9CCB" stroke-width="6"/>
+      </g>
+    </g>
+    <text x="600" y="330" text-anchor="middle" font-family="'Segoe Print', 'Comic Sans MS', 'Chalkboard SE', 'Noto Sans TC', 'Microsoft JhengHei', cursive" font-size="40" font-weight="700" fill="#2F7A3F" transform="rotate(-6 600 330)">下雨也開心</text>
+  </g>
+</svg>
