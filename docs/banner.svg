@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">slaude_pic</title>
+  <desc id="d">Banner: a painter's palette with six colours and a brush.</desc>
+  <defs>
+    <clipPath id="card"><rect x="0" y="0" width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#CFE6DC"/><circle cx="520" cy="350" r="120" fill="#F8E6B8"/>
+    <g transform="rotate(-8 740 190)">
+      <ellipse cx="748" cy="202" rx="176" ry="126" fill="#1F3B3A" opacity="0.18"/>
+      <ellipse cx="740" cy="190" rx="176" ry="126" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="5"/>
+      <circle cx="650" cy="232" r="26" fill="#F7F5EF" stroke="#1F3B3A" stroke-width="5"/>
+      <circle cx="648" cy="128" r="20" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/><circle cx="712" cy="100" r="20" fill="#E9B44C" stroke="#1F3B3A" stroke-width="4"/><circle cx="782" cy="104" r="20" fill="#3E8E7E" stroke="#1F3B3A" stroke-width="4"/><circle cx="842" cy="138" r="20" fill="#4E8FA8" stroke="#1F3B3A" stroke-width="4"/><circle cx="862" cy="200" r="20" fill="#B388FF" stroke="#1F3B3A" stroke-width="4"/><circle cx="826" cy="256" r="20" fill="#FF9DBB" stroke="#1F3B3A" stroke-width="4"/>
+    </g>
+    <g transform="rotate(38 900 210)">
+      <rect x="892" y="60" width="16" height="190" rx="8" fill="#E9B44C" stroke="#1F3B3A" stroke-width="4"/>
+      <rect x="888" y="238" width="24" height="26" fill="#C9D3D2" stroke="#1F3B3A" stroke-width="4"/>
+      <path d="M888 264 h24 q4 40 -12 62 q-16 -22 -12 -62 z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">SVG · 手寫程式 · 14 種畫風</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">slaude_pic</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">Claude 畫的插圖集：一張一種畫風</text>
+    <g class="sans" font-size="15" font-weight="600"><rect x="64" y="234" width="67" height="34" rx="17" fill="#F6DCD2"/><text x="97" y="256" text-anchor="middle" fill="#1F3B3A">14 張</text><rect x="143" y="234" width="86" height="34" rx="17" fill="#CFE6DC"/><text x="186" y="256" text-anchor="middle" fill="#1F3B3A">放大不糊</text><rect x="241" y="234" width="86" height="34" rx="17" fill="#D6E8EE"/><text x="284" y="256" text-anchor="middle" fill="#1F3B3A">全是文字</text></g>
+  </g>
+</svg>

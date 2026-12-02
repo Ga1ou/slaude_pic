@@ -1,3 +1,5 @@
+![slaude_pic 首圖](docs/banner.svg)
+
 # slaude_pic
 
 14 張插圖，14 種畫風，全部由 Claude 畫的。
