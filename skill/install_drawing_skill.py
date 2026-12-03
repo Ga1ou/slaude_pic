@@ -1,8 +1,8 @@
-"""Copy drawing_skill.md to where Codex and Hermes look for skills.
+"""Copy drawing_skill.md and check_svg.py to where Codex and Hermes look for skills.
 
 The drawing rules live in one file, drawing_skill.md, next to this script. Codex and Hermes each
-need their own copy with their own header. Run this again whenever drawing_skill.md changes, so
-the copies never drift apart:
+need their own copy with their own header, and the checking script the rules tell them to run.
+Run this again whenever drawing_skill.md or check_svg.py changes, so the copies never drift apart:
 
     python install_drawing_skill.py
 
@@ -14,6 +14,7 @@ import sys
 from pathlib import Path
 
 SOURCE = Path(__file__).resolve().with_name("drawing_skill.md")
+CHECKER = SOURCE.with_name("check_svg.py")
 SKILL_NAME = "sun-drawing"
 
 # Codex reads only `name` and `description` here. The description decides when the skill is picked,
@@ -52,18 +53,20 @@ metadata:
 """
 
 # The first line is plain English on purpose: it stays readable when the Chinese has been read wrongly.
+# The last line gives the checking script's full path, so a tool can run it without looking for it.
 COPY_NOTE = (
     "> ENCODING: this file is UTF-8 Chinese. If the text below looks garbled, read the file again as UTF-8 "
     "(PowerShell: `Get-Content -Raw -Encoding UTF8`) before you do anything else.\n>\n"
-    "> 這份是複本。正本是 `%s`。要改規則請改正本，再執行它旁邊的 `install_drawing_skill.py`。\n\n")
+    "> 這份是複本。正本是 `%(source)s`。要改規則請改正本，再執行它旁邊的 `install_drawing_skill.py`。\n>\n"
+    "> 檢查程式在這裡，每一張圖寫完都要跑（第 8 節第 6 步）：`python \"%(checker)s\" <圖檔>`\n\n")
 
 # Only in the Codex copy. Codex runs commands in a sandbox where Edge cannot start. Told only to
 # "try once", it still spent three to five minutes on other flags, other browsers and other converters
 # (measured twice on 2026-12-03), so this says plainly that none of it works there.
 CODEX_CANNOT_LOOK = (
-    "> **在 Codex 裡，跳過第 8 節第 6 步（轉成 PNG 來看）。** Codex 的沙盒擋住 Edge，這已經實測過兩次："
+    "> **在 Codex 裡，跳過第 8 節第 7 步（轉成 PNG 來看）。** Codex 的沙盒擋住 Edge，這已經實測過兩次："
     "換參數、換瀏覽器、找別的轉檔工具、自己寫程式轉，都不會成功，只會多花五分鐘。"
-    "寫完 SVG 之後只做兩件事：用 Python 的 `xml.etree.ElementTree` 確認檔案解析得過，再照第 9 節的清單把座標對一次。"
+    "寫完 SVG 之後只做一件事：跑上面那支檢查程式，改到最後一行是 `PASS`。不要再自己一行一行對座標。"
     "然後直接交付，並說明「沒有實際看過圖」。\n\n")
 
 
@@ -105,22 +108,23 @@ def install(tool, skills_folder, skill_folder, files):
 
 
 def main():
-    if not SOURCE.is_file():
-        print("Cannot find %s" % SOURCE)
-        return 1
-    note = COPY_NOTE % SOURCE
+    for needed in (SOURCE, CHECKER):
+        if not needed.is_file():
+            print("Cannot find %s" % needed)
+            return 1
     body = body_of(SOURCE.read_text(encoding="utf-8"))
+    checker = CHECKER.read_text(encoding="utf-8")
 
-    codex = codex_skills_folder()
-    hermes = hermes_skills_folder()
+    def files_for(skill_folder, header, only_this_tool=""):
+        note = COPY_NOTE % {"source": SOURCE, "checker": skill_folder / "scripts" / "check_svg.py"}
+        return {"SKILL.md": header + "\n" + note + only_this_tool + body, "scripts/check_svg.py": checker}
+
+    codex = codex_skills_folder() / SKILL_NAME
+    hermes = hermes_skills_folder() / "creative" / SKILL_NAME
     installed = [
-        install("Codex", codex, codex / SKILL_NAME, {
-            "SKILL.md": CODEX_HEADER + "\n" + note + CODEX_CANNOT_LOOK + body,
-            "agents/openai.yaml": CODEX_LIST_ENTRY,
-        }),
-        install("Hermes", hermes, hermes / "creative" / SKILL_NAME, {
-            "SKILL.md": HERMES_HEADER + "\n" + note + body,
-        }),
+        install("Codex", codex_skills_folder(), codex,
+                dict(files_for(codex, CODEX_HEADER, CODEX_CANNOT_LOOK), **{"agents/openai.yaml": CODEX_LIST_ENTRY})),
+        install("Hermes", hermes_skills_folder(), hermes, files_for(hermes, HERMES_HEADER)),
     ]
     if not any(installed):
         print("Nothing was installed.")
