@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t3 d3">
+  <title id="t3">珍珠奶茶</title>
+  <desc id="d3">Banner: a smiling cup of bubble tea with three pearl characters around it.</desc>
+  <defs>
+    <clipPath id="card3"><rect width="1000" height="360" rx="28"/></clipPath>
+    <clipPath id="cup3"><path d="M-76 0 L-58 192 Q-57 204 -45 204 H45 Q57 204 58 192 L76 0 Z"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#card3)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#CFE6DC"/>
+    <circle cx="540" cy="350" r="120" fill="#F8E6B8"/>
+    <!-- 兩顆閃光 -->
+    <path d="M0 -13 Q0 0 13 0 Q0 0 0 13 Q0 0 -13 0 Q0 0 0 -13 Z" fill="#E9B44C" transform="translate(646 112)"/><path d="M0 -8 Q0 0 8 0 Q0 0 0 8 Q0 0 -8 0 Q0 0 0 -8 Z" fill="#E9B44C" transform="translate(626 84)"/>
+    <!-- 地上的兩顆珍珠 -->
+    <ellipse cx="856" cy="327" rx="21.6" ry="5" fill="#1F3B3A" opacity="0.15"/><ellipse cx="900" cy="332" rx="13.5" ry="5" fill="#1F3B3A" opacity="0.15"/>
+    <!-- 主角：有表情的杯子，封膜上坐著一顆珍珠 -->
+    <g transform="translate(748 116) rotate(-4 0 100)">
+      <path d="M-76 0 L-58 192 Q-57 204 -45 204 H45 Q57 204 58 192 L76 0 Z" fill="#1F3B3A" opacity="0.18" transform="translate(9 10)"/>
+      <rect x="6" y="-78" width="20" height="74" rx="4" fill="#E9B44C" stroke="#1F3B3A" stroke-width="4" transform="rotate(8 16 0)"/>
+      <path d="M-76 0 L-58 192 Q-57 204 -45 204 H45 Q57 204 58 192 L76 0 Z" fill="#FFFFFF"/>
+      <g clip-path="url(#cup3)">
+        <rect x="-80" y="26" width="160" height="180" fill="#E9B9A1"/>
+        <rect x="-80" y="26" width="160" height="8" fill="#F6DCD2"/>
+      
+        <path d="M-61 44 L-54 128" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" opacity="0.5"/>
+        <rect x="-48" y="42" width="30" height="30" rx="6" fill="#F7F5EF" fill-opacity="0.8" stroke="#1F3B3A" stroke-width="2.5" transform="rotate(-12 -33 57)"/><rect x="-10" y="36" width="30" height="30" rx="6" fill="#F7F5EF" fill-opacity="0.8" stroke="#1F3B3A" stroke-width="2.5" transform="rotate(10 5 51)"/><rect x="24" y="46" width="30" height="30" rx="6" fill="#F7F5EF" fill-opacity="0.8" stroke="#1F3B3A" stroke-width="2.5" transform="rotate(24 39 61)"/>
+        <circle cx="-42" cy="190" r="10" fill="#1F3B3A"/><circle cx="-45.0" cy="187.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="-21" cy="190" r="10" fill="#1F3B3A"/><circle cx="-24.0" cy="187.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="0" cy="190" r="10" fill="#1F3B3A"/><circle cx="-3.0" cy="187.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="21" cy="190" r="10" fill="#1F3B3A"/><circle cx="18.0" cy="187.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="42" cy="190" r="10" fill="#1F3B3A"/><circle cx="39.0" cy="187.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="-46" cy="171" r="10" fill="#1F3B3A"/><circle cx="-49.0" cy="168.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="-25" cy="171" r="10" fill="#1F3B3A"/><circle cx="-28.0" cy="168.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="-4" cy="171" r="10" fill="#1F3B3A"/><circle cx="-7.0" cy="168.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="17" cy="171" r="10" fill="#1F3B3A"/><circle cx="14.0" cy="168.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="38" cy="171" r="10" fill="#1F3B3A"/><circle cx="35.0" cy="168.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="-45" cy="153" r="10" fill="#1F3B3A"/><circle cx="-48.0" cy="150.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="-23" cy="153" r="10" fill="#1F3B3A"/><circle cx="-26.0" cy="150.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="-1" cy="153" r="10" fill="#1F3B3A"/><circle cx="-4.0" cy="150.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="21" cy="153" r="10" fill="#1F3B3A"/><circle cx="18.0" cy="150.0" r="2.6" fill="#F7F5EF" opacity="0.55"/><circle cx="43" cy="153" r="10" fill="#1F3B3A"/><circle cx="40.0" cy="150.0" r="2.6" fill="#F7F5EF" opacity="0.55"/>
+      </g>
+      <path d="M-76 0 L-58 192 Q-57 204 -45 204 H45 Q57 204 58 192 L76 0 Z" fill="none" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="-84" y="-12" width="168" height="18" rx="8" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4"/>
+      
+      <circle cx="-22" cy="104" r="6" fill="#1F3B3A"/><circle cx="22" cy="104" r="6" fill="#1F3B3A"/>
+      <circle cx="-24" cy="102" r="2" fill="#FFFFFF"/><circle cx="20" cy="102" r="2" fill="#FFFFFF"/>
+      <path d="M-8 114 Q0 123 8 114" fill="none" stroke="#1F3B3A" stroke-width="3.5" stroke-linecap="round"/>
+      <ellipse cx="-40" cy="116" rx="9" ry="5.5" fill="#E86A4F" opacity="0.45"/><ellipse cx="40" cy="116" rx="9" ry="5.5" fill="#E86A4F" opacity="0.45"/>
+      <circle cx="-46" cy="-27" r="15" fill="#1F3B3A"/><path d="M-56.6 -32.0 A11.9 11.9 0 0 1 -50.4 -37.6" fill="none" stroke="#5E7472" stroke-width="1.9" stroke-linecap="round"/><circle cx="-51.0" cy="-28.2" r="2.0" fill="#F7F5EF"/><circle cx="-41.0" cy="-28.2" r="2.0" fill="#F7F5EF"/><path d="M-49.8 -23.2 Q-46.0 -19.5 -42.2 -23.2" fill="none" stroke="#F7F5EF" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="-54.8" cy="-23.2" rx="2.8" ry="1.9" fill="#E86A4F"/><ellipse cx="-37.2" cy="-23.2" rx="2.8" ry="1.9" fill="#E86A4F"/>
+    </g>
+    <circle cx="852" cy="304" r="24" fill="#1F3B3A"/><path d="M835.0 296.0 A19.0 19.0 0 0 1 845.0 287.0" fill="none" stroke="#5E7472" stroke-width="3.0" stroke-linecap="round"/><circle cx="844.0" cy="302.0" r="3.2" fill="#F7F5EF"/><circle cx="860.0" cy="302.0" r="3.2" fill="#F7F5EF"/><path d="M846.0 310.0 Q852.0 316.0 858.0 310.0" fill="none" stroke="#F7F5EF" stroke-width="2.6" stroke-linecap="round"/><ellipse cx="838.0" cy="310.0" rx="4.5" ry="3.0" fill="#E86A4F"/><ellipse cx="866.0" cy="310.0" rx="4.5" ry="3.0" fill="#E86A4F"/><circle cx="896" cy="318" r="15" fill="#1F3B3A"/><path d="M885.4 313.0 A11.9 11.9 0 0 1 891.6 307.4" fill="none" stroke="#5E7472" stroke-width="1.9" stroke-linecap="round"/><circle cx="891.0" cy="316.8" r="2.0" fill="#F7F5EF"/><circle cx="901.0" cy="316.8" r="2.0" fill="#F7F5EF"/><path d="M892.2 321.8 Q896.0 325.5 899.8 321.8" fill="none" stroke="#F7F5EF" stroke-width="1.6" stroke-linecap="round"/><ellipse cx="887.2" cy="321.8" rx="2.8" ry="1.9" fill="#E86A4F"/><ellipse cx="904.8" cy="321.8" rx="2.8" ry="1.9" fill="#E86A4F"/>
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">TAIWAN · EVERYDAY</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">珍珠奶茶</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">一杯冰的，珍珠多一點</text>
+    <g class="sans" font-size="15" font-weight="600">
+      <rect x="64" y="234" width="96" height="34" rx="17" fill="#F6DCD2"/>
+      <text x="112" y="256" text-anchor="middle" fill="#1F3B3A">微冰微糖</text>
+      <rect x="172" y="234" width="96" height="34" rx="17" fill="#CFE6DC"/>
+      <text x="220" y="256" text-anchor="middle" fill="#1F3B3A">大顆珍珠</text>
+      <rect x="280" y="234" width="110" height="34" rx="17" fill="#D6E8EE"/>
+      <text x="335" y="256" text-anchor="middle" fill="#1F3B3A">三分鐘一杯</text>
+    </g>
+  </g>
+</svg>

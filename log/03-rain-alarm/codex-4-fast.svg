@@ -1,0 +1,136 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">rain_alarm 首圖</title>
+  <desc id="d">Banner: a clothesline with three hanging shirts and a small rain cloud above it, next to a phone showing a rain alert. Tags: half an hour early, the phone rings, no need to watch the sky.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'Noto Sans TC', 'Noto Sans CJK TC', monospace; }
+    </style>
+    <marker id="drop" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M2 1 L8 5 L2 9" fill="none" stroke="#4E8FA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="880" cy="58" r="168" fill="#CFE6DC"/>
+    <circle cx="540" cy="352" r="122" fill="#F8E6B8"/>
+
+    <!-- 主角：晾衣繩和兩件吊著的衣服 -->
+    <g transform="rotate(-5 760 200)">
+      <!-- 兩根曬衣桿 -->
+      <g stroke="#1F3B3A" stroke-width="4" stroke-linecap="round">
+        <line x1="572" y1="88" x2="572" y2="306"/>
+        <line x1="872" y1="88" x2="872" y2="306"/>
+      </g>
+      <g fill="#1F3B3A"><circle cx="572" cy="86" r="7"/><circle cx="872" cy="86" r="7"/></g>
+      <!-- 第一根桿子的底座 -->
+      <path d="M548 306 H596 L588 292 H556 Z" fill="#F7F5EF" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <!-- 影子 -->
+      <ellipse cx="724" cy="318" rx="196" ry="12" fill="#1F3B3A" opacity="0.12"/>
+      <!-- 晾衣繩：微微下垂 -->
+      <path d="M572 106 Q721 134 872 106" fill="none" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/>
+
+      <!-- 衣服一：珊瑚色的外套，兩側袖子  -->
+      <g>
+        <path d="M612 122 H694 L700 140 L716 196 L690 204 L680 178 V268 H626 V178 L616 204 L590 196 L606 140 Z"
+              fill="#E86A4F" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+        <!-- 領口和掛繩 -->
+        <path d="M634 122 Q653 140 672 122" fill="none" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/>
+        <path d="M653 122 V110" stroke="#1F3B3A" stroke-width="3"/>
+        <rect x="648" y="104" width="10" height="18" rx="3" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="3"/>
+        <!-- 前襟和口袋 -->
+        <line x1="653" y1="142" x2="653" y2="266" stroke="#1F3B3A" stroke-width="2.5"/>
+        <circle cx="660" cy="160" r="3" fill="#1F3B3A"/>
+        <circle cx="660" cy="190" r="3" fill="#1F3B3A"/>
+        <circle cx="660" cy="220" r="3" fill="#1F3B3A"/>
+        <rect x="664" y="200" width="13" height="22" rx="3" fill="#F6DCD2" stroke="#1F3B3A" stroke-width="2.5"/>
+        <!-- 下擺的一條淡邊 -->
+        <rect x="626" y="258" width="54" height="10" fill="#E9B9A1"/>
+        <path d="M626 258 H680" stroke="#1F3B3A" stroke-width="2.5" stroke-dasharray="4 4"/>
+        <!-- 布的皺褶 -->
+        <path d="M634 185 Q640 215 636 250" fill="none" stroke="#1F3B3A" stroke-width="2" opacity="0.4"/>
+        <!-- 夾子 -->
+        <g fill="#E9B44C" stroke="#1F3B3A" stroke-width="3">
+          <rect x="612" y="110" width="12" height="22" rx="4" transform="rotate(-8 618 121)"/>
+          <rect x="682" y="110" width="12" height="22" rx="4" transform="rotate(8 688 121)"/>
+        </g>
+      </g>
+
+      <!-- 衣服二：奶油黃的兒童短袖，小小的 -->
+      <g>
+        <path d="M760 138 H806 L810 148 L820 178 L802 184 L796 168 V232 H770 V168 L764 184 L746 178 L756 148 Z"
+              fill="#F8E6B8" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M772 138 Q783 150 794 138" fill="none" stroke="#1F3B3A" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M783 138 V128" stroke="#1F3B3A" stroke-width="3"/>
+        <!-- 胸前的小雨滴印花 -->
+        <path d="M783 172 C 786 176, 787.5 178, 787.5 180 A 5 5 0 1 1 778.5 180 C 778.5 178, 780 176, 783 172 Z" fill="#4E8FA8"/>
+        <!-- 夾子 -->
+        <rect x="776" y="126" width="10" height="18" rx="3" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="3"/>
+      </g>
+
+      <!-- 衣服三：薄荷色的襪子一雙 -->
+      <g>
+        <path d="M848 138 V204 Q848 222 866 222 H888 Q894 222 894 216 V206 Q894 200 886 200 H866 V138 Z"
+              fill="#CFE6DC" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M856 138 V200" stroke="#1F3B3A" stroke-width="2" opacity="0.45"/>
+        <rect x="848" y="138" width="46" height="9" fill="#3E8E7E"/>
+        <rect x="842" y="128" width="12" height="20" rx="3" fill="#E9B44C" stroke="#1F3B3A" stroke-width="3"/>
+      </g>
+    </g>
+
+    <!-- 雲和雨：掛在繩子上方，預告等一下會下雨 -->
+    <g transform="translate(612 58)">
+      <path d="M24 26 A16 16 0 0 1 48 10 A20 20 0 0 1 86 14 A16 16 0 0 1 104 26 Q120 26 120 42 Q120 56 106 56 H22 Q6 56 6 42 Q6 28 24 26 Z"
+            fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round" transform="translate(6 8)" opacity="0.18"/>
+      <path d="M24 26 A16 16 0 0 1 48 10 A20 20 0 0 1 86 14 A16 16 0 0 1 104 26 Q120 26 120 42 Q120 56 106 56 H22 Q6 56 6 42 Q6 28 24 26 Z"
+            fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <g stroke="#4E8FA8" stroke-width="4.5" stroke-linecap="round">
+        <line x1="32" y1="70" x2="27" y2="84"/>
+        <line x1="58" y1="72" x2="53" y2="88"/>
+        <line x1="84" y1="70" x2="79" y2="84"/>
+      </g>
+    </g>
+
+    <!-- 配角：手機，螢幕上跳出提醒 -->
+    <g transform="rotate(4 884 266)">
+      <rect x="838" y="186" width="92" height="174" rx="20" fill="#1F3B3A" opacity="0.18" transform="translate(6 8)"/>
+      <rect x="838" y="186" width="92" height="174" rx="20" fill="#1F3B3A"/>
+      <rect x="846" y="196" width="76" height="154" rx="13" fill="#D6E8EE"/>
+      <!-- 喇叭孔和相機 -->
+      <rect x="868" y="190" width="32" height="5" rx="2.5" fill="#5E7472"/>
+      <circle cx="884" cy="204" r="2.5" fill="#1F3B3A"/>
+      <!-- 主畫面上的小通知 -->
+      <rect x="846" y="196" width="76" height="26" fill="#F7F5EF" opacity="0.8"/>
+      <text x="908" y="216" text-anchor="middle" class="mono" font-size="12" fill="#1F3B3A">14:20</text>
+      <rect x="834" y="236" width="100" height="70" rx="12" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="3"/>
+      <rect x="844" y="246" width="20" height="20" rx="5" fill="#3E8E7E"/>
+      <path d="M848 256 C 850 259, 851 260.5, 851 262 A 3.5 3.5 0 1 1 844 262 C 844 260.5, 845 259, 848 256 Z" fill="#FFFFFF"/>
+      <text x="872" y="261" class="sans" font-size="12" font-weight="700" fill="#1F3B3A">rain_alarm</text>
+      <text x="844" y="284" class="serif" font-size="15" font-weight="700" fill="#1F3B3A">收衣服囉</text>
+      <text x="844" y="298" class="sans" font-size="11" fill="#5E7472">30 分鐘後下雨</text>
+      <!-- 底部橫條 -->
+      <rect x="858" y="330" width="52" height="6" rx="3" fill="#F7F5EF"/>
+    </g>
+
+    <!-- 雲到手機的三條雨絲，示意「會提醒」 -->
+    <g stroke="#4E8FA8" stroke-width="2.5" stroke-linecap="round" fill="none" marker-end="url(#drop)">
+      <line x1="726" y1="120" x2="754" y2="168"/>
+      <line x1="744" y1="126" x2="780" y2="182"/>
+    </g>
+
+    <!-- 左邊的文字 -->
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">RAIN ALARM</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">rain_alarm</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">快下雨，手機先幫你叫一聲</text>
+    <g class="sans" font-size="15" font-weight="600">
+      <rect x="64" y="234" width="118" height="34" rx="17" fill="#F6DCD2"/>
+      <text x="123" y="256" text-anchor="middle" fill="#1F3B3A">提前半小時</text>
+      <rect x="194" y="234" width="104" height="34" rx="17" fill="#CFE6DC"/>
+      <text x="246" y="256" text-anchor="middle" fill="#1F3B3A">手機會響</text>
+      <rect x="310" y="234" width="130" height="34" rx="17" fill="#D6E8EE"/>
+      <text x="375" y="256" text-anchor="middle" fill="#1F3B3A">不用一直看天</text>
+    </g>
+  </g>
+</svg>

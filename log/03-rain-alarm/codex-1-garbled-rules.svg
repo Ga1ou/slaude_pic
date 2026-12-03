@@ -1,0 +1,67 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">rain_alarm：下雨前提醒收衣服</title>
+  <desc id="d">Banner: a shirt hanging on a clothesline under a rain cloud, with a phone showing a rain alert. Tags read: half an hour early, phone rings, no need to watch the sky.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="868" cy="44" r="158" fill="#D6E8EE"/>
+    <circle cx="556" cy="356" r="96" fill="#F8E6B8"/>
+
+    <!-- clothesline -->
+    <path d="M556 148 Q760 188 956 136" fill="none" stroke="#1F3B3A" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- rain cloud -->
+    <path d="M604 98 C588 98 576 86 576 70 C576 56 586 44 600 42 C604 24 620 12 640 12 C654 12 666 18 674 28 C682 18 694 12 708 14 C726 16 738 30 740 48 C754 52 762 64 762 76 C762 90 752 98 738 98 Z"
+          fill="#F7F5EF" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M614 112 C620 122 618 132 610 140" fill="none" stroke="#4E8FA8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M648 118 C654 128 652 138 644 146" fill="none" stroke="#4E8FA8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M682 114 C688 124 686 134 678 142" fill="none" stroke="#4E8FA8" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- shirt -->
+    <path d="M640 172 L612 186 L594 216 L618 230 L634 206 L634 292 Q634 300 642 300 L718 300 Q726 300 726 292 L726 206 L742 230 L766 216 L748 186 L720 172 Q680 196 640 172 Z"
+          fill="#CFE6DC" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M634 262 L726 262" fill="none" stroke="#3E8E7E" stroke-width="3" opacity="0.55" stroke-linecap="round"/>
+    <path d="M680 222 C686 232 690 238 690 244 A10 10 0 1 1 670 244 C670 238 674 232 680 222 Z"
+          fill="#E86A4F" stroke="#1F3B3A" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- pegs -->
+    <g fill="#E9B44C" stroke="#1F3B3A" stroke-width="3" stroke-linejoin="round">
+      <rect x="633" y="146" width="14" height="28" rx="5"/>
+      <rect x="712" y="148" width="14" height="28" rx="5"/>
+    </g>
+
+    <!-- phone -->
+    <g transform="rotate(-4 884 252)">
+      <rect x="819" y="186" width="132" height="140" rx="24" fill="#1F3B3A" opacity="0.18" transform="translate(8 10)"/>
+      <rect x="819" y="186" width="132" height="140" rx="24" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/>
+      <rect x="829" y="202" width="112" height="112" rx="12" fill="#D6E8EE"/>
+      <rect x="866" y="190" width="38" height="7" rx="3.5" fill="#1F3B3A"/>
+      <circle cx="885" cy="222" r="20" fill="#E86A4F" stroke="#1F3B3A" stroke-width="2.5"/>
+      <path d="M885 211 C890 217 892 220 892 223 A7 7 0 1 1 878 223 C878 220 880 217 885 211 Z" fill="#FFFFFF"/>
+      <path d="M875 232 L895 232" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="885" y="258" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1F3B3A">10 分鐘後</text>
+      <text x="885" y="280" text-anchor="middle" class="sans" font-size="13" fill="#1F3B3A">下雨，收衣服</text>
+      <circle cx="885" cy="236" r="2.5" fill="#FFFFFF"/>
+    </g>
+
+    <!-- headline -->
+    <text x="64" y="96" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">RAIN_ALARM</text>
+    <text x="62" y="160" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">雨前收衣</text>
+    <text x="64" y="200" class="sans" font-size="21" fill="#5E7472">快下雨時，手機先提醒你</text>
+
+    <g class="sans" font-size="15" font-weight="600" fill="#1F3B3A">
+      <rect x="64" y="230" width="108" height="36" rx="18" fill="#F6DCD2"/>
+      <text x="118" y="253" text-anchor="middle">提前半小時</text>
+      <rect x="184" y="230" width="92" height="36" rx="18" fill="#CFE6DC"/>
+      <text x="230" y="253" text-anchor="middle">手機會響</text>
+      <rect x="288" y="230" width="122" height="36" rx="18" fill="#D6E8EE"/>
+      <text x="349" y="253" text-anchor="middle">不用一直看天</text>
+    </g>
+  </g>
+</svg>

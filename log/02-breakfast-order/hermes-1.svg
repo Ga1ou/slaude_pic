@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">早餐店點餐小幫手</title>
+  <desc id="d">Banner: a handwritten breakfast-shop order slip with checked boxes, a table number and a red pen note, leaning next to a ham and egg sandwich.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1000" height="360" rx="28"/></clipPath>
+    <clipPath id="tri"><path d="M0 -74 L-56 4 H56 Z"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'Noto Sans TC', 'Noto Sans CJK TC', monospace; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#CFE6DC"/>
+    <circle cx="540" cy="350" r="120" fill="#F8E6B8"/>
+
+    <!-- 配角：一份火腿蛋吐司，放在小盤子上 -->
+    <g transform="translate(596 262) rotate(-8)">
+      <ellipse cx="4" cy="26" rx="70" ry="16" fill="#1F3B3A" opacity="0.18"/>
+      <ellipse cx="0" cy="16" rx="70" ry="16" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="3"/>
+      <ellipse cx="0" cy="16" rx="57" ry="10" fill="none" stroke="#D6E8EE" stroke-width="2"/>
+
+      <!-- 竹籤 -->
+      <line x1="2" y1="-104" x2="2" y2="-62" stroke="#1F3B3A" stroke-width="2.5" stroke-linecap="round"/>
+      <rect x="-8" y="-104" width="22" height="13" rx="3" fill="#D6E8EE" stroke="#1F3B3A" stroke-width="2.5" transform="rotate(-12 3 -97)"/>
+
+      <!-- 三明治 -->
+      <path d="M0 -74 L-56 4 H56 Z" fill="#F8E6B8" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <g clip-path="url(#tri)">
+        <rect x="-58" y="-74" width="116" height="26" fill="#F8E6B8"/>
+        <rect x="-58" y="-48" width="116" height="12" fill="#E9B44C"/>
+        <rect x="-58" y="-36" width="116" height="10" fill="#E9B9A1"/>
+        <rect x="-58" y="-26" width="116" height="14" fill="#CFE6DC"/>
+        <rect x="-58" y="-12" width="116" height="18" fill="#F8E6B8"/>
+        <!-- 吐司烤過的斑點 -->
+        <g fill="#E9B44C" opacity="0.55">
+          <circle cx="-30" cy="-3" r="2.4"/><circle cx="-14" cy="-6" r="1.8"/>
+          <circle cx="6" cy="-2" r="2.2"/><circle cx="26" cy="-5" r="1.6"/>
+          <circle cx="-6" cy="-60" r="1.8"/><circle cx="4" cy="-66" r="1.4"/>
+        </g>
+      </g>
+      <path d="M0 -74 L-56 4 H56 Z" fill="none" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-14 -50 H14" stroke="#1F3B3A" stroke-width="1.5" opacity="0.35"/>
+      <!-- 生菜探出來的一角 -->
+      <path d="M-52 -20 q-20 -5 -24 6 q-4 13 13 15 q8 1 11 -4" fill="#CFE6DC" stroke="#1F3B3A" stroke-width="2.5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- 主角：手寫的點餐單 -->
+    <g transform="rotate(5 775 186)">
+      <rect x="650" y="62" width="250" height="248" rx="6" fill="#1F3B3A" opacity="0.18" transform="translate(8 10)"/>
+      <rect x="650" y="62" width="250" height="248" rx="6" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4"/>
+
+      <!-- 表頭 -->
+      <path d="M650 68 Q650 62 656 62 H894 Q900 62 900 68 V104 H650 Z" fill="#CFE6DC"/>
+      <line x1="650" y1="104" x2="900" y2="104" stroke="#1F3B3A" stroke-width="3"/>
+      <text x="668" y="92" class="serif" font-size="20" font-weight="700" fill="#1F3B3A">早安早餐店</text>
+      <text x="884" y="90" text-anchor="end" class="sans" font-size="13" fill="#5E7472">單號 12</text>
+
+      <!-- 桌號與時間 -->
+      <text x="668" y="137" class="sans" font-size="13" fill="#5E7472">桌號</text>
+      <circle cx="716" cy="132" r="15" fill="#F6DCD2" stroke="#1F3B3A" stroke-width="2.5"/>
+      <text x="716" y="138" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#1F3B3A">5</text>
+      <text x="884" y="137" text-anchor="end" class="mono" font-size="13" fill="#5E7472">08:12</text>
+
+      <!-- 撕線 -->
+      <line x1="666" y1="153" x2="884" y2="153" stroke="#1F3B3A" stroke-width="1.5" stroke-dasharray="7 6" opacity="0.45"/>
+
+      <!-- 品項，三個都打了勾 -->
+      <g stroke="#1F3B3A" stroke-width="2.5" fill="#FFFFFF">
+        <rect x="666" y="170" width="16" height="16" rx="3"/>
+        <rect x="666" y="204" width="16" height="16" rx="3"/>
+        <rect x="666" y="238" width="16" height="16" rx="3"/>
+      </g>
+      <g stroke="#3E8E7E" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M669.5 178 l4.5 5.5 l9.5 -11"/>
+        <path d="M669.5 212 l4.5 5.5 l9.5 -11"/>
+        <path d="M669.5 246 l4.5 5.5 l9.5 -11"/>
+      </g>
+      <g class="sans" font-size="16" fill="#1F3B3A">
+        <text x="694" y="184">火腿蛋吐司</text>
+        <text x="694" y="218">大冰奶</text>
+        <text x="694" y="252">蛋餅</text>
+      </g>
+
+      <!-- 紅筆註記 -->
+      <g transform="rotate(-6 826 176)">
+        <text x="826" y="176" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#E86A4F">不加小黃瓜</text>
+        <path d="M792 181 q14 5 34 3 q18 -2 32 -1" fill="none" stroke="#E86A4F" stroke-width="2" stroke-linecap="round"/>
+        <path d="M790 176 q-14 6 -16 16" fill="none" stroke="#E86A4F" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- 撕線與總計 -->
+      <line x1="666" y1="268" x2="884" y2="268" stroke="#1F3B3A" stroke-width="1.5" stroke-dasharray="7 6" opacity="0.45"/>
+      <text x="668" y="296" class="sans" font-size="13" fill="#5E7472">共 3 樣</text>
+      <text x="884" y="300" text-anchor="end" class="serif" font-size="22" font-weight="700" fill="#1F3B3A">95 元</text>
+    </g>
+
+    <!-- 左邊的文字 -->
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">BREAKFAST · ORDER</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">早餐店點餐</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">客人點完，單子直接跳到櫃台</text>
+    <g class="sans" font-size="15" font-weight="600">
+      <rect x="64" y="234" width="90" height="34" rx="17" fill="#F6DCD2"/>
+      <text x="109" y="256" text-anchor="middle" fill="#1F3B3A">不用排隊</text>
+      <rect x="166" y="234" width="105" height="34" rx="17" fill="#CFE6DC"/>
+      <text x="218" y="256" text-anchor="middle" fill="#1F3B3A">老闆不漏單</text>
+      <rect x="283" y="234" width="90" height="34" rx="17" fill="#D6E8EE"/>
+      <text x="328" y="256" text-anchor="middle" fill="#1F3B3A">手機就能點</text>
+    </g>
+  </g>
+</svg>

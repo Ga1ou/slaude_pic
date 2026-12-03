@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="t d">
+  <title id="t">三個步驟</title>
+  <desc id="d">Three steps from left to right: read this week's issues, sort them into a table, post the report on Friday.</desc>
+  <defs>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+      .mono  { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'Noto Sans TC', 'Noto Sans CJK TC', monospace; }
+      .title { font-size: 23px; font-weight: 700; fill: #1F3B3A; }
+      .code  { font-size: 15px; fill: #1F3B3A; }
+      .note  { font-size: 15px; fill: #5E7472; }
+      .num   { font-size: 18px; font-weight: 700; fill: #F7F5EF; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1F3B3A"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="330" rx="28" fill="#F7F5EF"/>
+
+  <text x="50" y="62" class="serif" font-size="30" font-weight="700" fill="#1F3B3A">三個步驟</text>
+  <text x="50" y="92" class="sans" font-size="17" fill="#5E7472">weekly_report.py 每週五依序做這三件事</text>
+
+  <!-- 箭頭畫在卡片之間 30px 的空隙裡 -->
+  <g stroke="#1F3B3A" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <line x1="334" y1="205" x2="356" y2="205"/>
+    <line x1="644" y1="205" x2="666" y2="205"/>
+  </g>
+
+  <g>
+    <rect x="50" y="120" width="280" height="170" rx="20" fill="#D6E8EE"/>
+    <circle cx="86" cy="156" r="19" fill="#4E8FA8"/>
+    <text x="86" y="162" text-anchor="middle" class="sans num">1</text>
+    <text x="118" y="164" class="serif title">讀這週的工作</text>
+    <rect x="70" y="190" width="240" height="34" rx="10" fill="#F7F5EF"/>
+    <text x="84" y="212" class="mono code">Redmine 週一到週五</text>
+    <text x="72" y="258" class="sans note">只讀我負責的項目</text>
+  </g>
+
+  <g>
+    <rect x="360" y="120" width="280" height="170" rx="20" fill="#CFE6DC"/>
+    <circle cx="396" cy="156" r="19" fill="#3E8E7E"/>
+    <text x="396" y="162" text-anchor="middle" class="sans num">2</text>
+    <text x="428" y="164" class="serif title">整理成表格</text>
+    <rect x="380" y="190" width="240" height="34" rx="10" fill="#F7F5EF"/>
+    <text x="394" y="212" class="sans code">完成、進行中、卡住</text>
+    <text x="382" y="258" class="sans note">逾期的排在最上面</text>
+  </g>
+
+  <g>
+    <rect x="671.5" y="121.5" width="277" height="167" rx="20" fill="#F7F5EF" stroke="#E86A4F" stroke-width="3" stroke-dasharray="9 7"/>
+    <circle cx="706" cy="156" r="19" fill="#E86A4F"/>
+    <text x="706" y="162" text-anchor="middle" class="sans num">3</text>
+    <text x="738" y="164" class="serif title">貼出週報</text>
+    <rect x="690" y="190" width="240" height="34" rx="10" fill="#F6DCD2"/>
+    <text x="704" y="212" class="sans code">週五 17:30</text>
+    <text x="692" y="258" class="sans note">送出前由你本人看過</text>
+  </g>
+</svg>
