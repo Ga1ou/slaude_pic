@@ -35,6 +35,8 @@ EDGE_MARGIN = 16       # section 6: the main object and its companion stay this 
 TIGHT = 8              # less room than this is reported; the width of words is only an estimate
 BACKGROUND_SHARE = 0.85  # a rectangle that covers this much of the picture is the background
 SHADOW_OPACITY = 0.3   # fainter than this is a shadow, and a shadow may be cut by an edge
+SOLID_OPACITY = 0.9    # at least this solid, a shape hides the words under it
+HIDDEN_SHARE = 0.12    # words with more than this share of their letters under a later shape are reported
 
 NUMBER = re.compile(r"[-+]?(?:\d*\.\d+|\d+\.?)(?:[eE][-+]?\d+)?")
 COLOUR_IN_USE = re.compile(r"(?:fill|stroke|stop-color|flood-color|color)\s*[=:]\s*[\"']?\s*#([0-9A-Fa-f]{6}|[0-9A-Fa-f]{3})\b")
@@ -234,6 +236,23 @@ def letter_width(letter, style):
 # ---------------------------------------------------------------- what is on the picture
 
 @dataclass
+class Cover:
+    """A solid rectangle, circle or ellipse. Whatever was drawn before it and lies under it cannot be seen."""
+    line: int
+    tag: str
+    order: int
+    back: tuple      # from the picture to the shape's own coordinates
+    place: tuple     # rect: (x, y, width, height); circle and ellipse: (centre x, centre y, radius x, radius y)
+
+    def holds(self, point):
+        x, y = move(self.back, point)
+        a, b, c, d = self.place
+        if self.tag == "rect":
+            return a <= x <= a + c and b <= y <= b + d
+        return c > 0 and d > 0 and ((x - a) / c) ** 2 + ((y - b) / d) ** 2 <= 1
+
+
+@dataclass
 class Words:
     """One line of words, as it lies on the picture."""
     line: int
@@ -244,6 +263,14 @@ class Words:
     probe: tuple     # a point just inside where the words start; the box around this point is their box
     matrix: tuple    # from the coordinates the words were written in to the picture
     box: tuple       # (left, top, right, bottom) in the coordinates the words were written in
+    order: int       # its place in the file; what comes later is painted on top
+    window: Cover    # the rectangle of the clip path the words are under, or None; outside it they do not show
+
+    def letters(self):
+        """36 points spread over the letters, on the picture."""
+        left, top, right, bottom = self.box
+        return [move(self.matrix, (left + (right - left) * (column + 0.5) / 12, top + (bottom - top) * row))
+                for row in (0.25, 0.5, 0.75) for column in range(12)]
 
 
 @dataclass
@@ -255,6 +282,7 @@ class Box:
     y: float
     w: float
     h: float
+    order: int       # its place in the file; what comes later is painted on top
 
 
 @dataclass
@@ -384,9 +412,10 @@ class Picture:
         self.height = view[3] if len(view) == 4 else number(root.get("height"))
         self.rules = rules_in_style_blocks(root)
         self.clip_paths = {node.get("id"): node for node in root.everything_inside() if node.tag == "clipPath"}
-        self.words, self.boxes, self.shapes = [], [], []
+        self.words, self.boxes, self.shapes, self.covers = [], [], [], []
+        self.order = 0
         for child in root.children():
-            self.collect(child, IDENTITY, passed_down({}, own_style(root, self.rules)), 1.0, False)
+            self.collect(child, IDENTITY, passed_down({}, own_style(root, self.rules)), 1.0, False, None)
 
     def clips_to_the_whole_picture(self, reference):
         """True for a clip path that is just the picture's own rounded outline."""
@@ -399,15 +428,28 @@ class Picture:
                 and number(rect.get("height"), 0, self.height) >= self.height - 1
                 and abs(number(rect.get("x"))) <= 1 and abs(number(rect.get("y"))) <= 1)
 
-    def collect(self, node, matrix, style, opacity, clipped):
+    def window_of(self, reference, matrix):
+        """A clip path that is one plain rectangle, as a Cover. None for every other clip path."""
+        found = re.search(r"#([^)\s\"']+)", reference)
+        shapes = self.clip_paths[found.group(1)].children() if found and found.group(1) in self.clip_paths else []
+        if len(shapes) != 1 or shapes[0].tag != "rect" or shapes[0].get("transform"):
+            return None
+        rect = shapes[0]
+        return Cover(rect.line, "rect", 0, undo(matrix),
+                     (number(rect.get("x"), 0, self.width), number(rect.get("y"), 0, self.height),
+                      number(rect.get("width"), 0, self.width), number(rect.get("height"), 0, self.height)))
+
+    def collect(self, node, matrix, style, opacity, clipped, window):
         if node.tag in NOT_DRAWN:
             return
+        self.order += 1
         own = own_style(node, self.rules)
         style = passed_down(style, own)
         matrix = combine(matrix, matrix_of(node.get("transform")))
         opacity *= number(own.get("opacity"), 1.0)
         if own.get("clip-path") and not self.clips_to_the_whole_picture(own["clip-path"]):
             clipped = True  # cut on purpose by its own clip path, so the edges of the picture do not matter
+            window = self.window_of(own["clip-path"], matrix) or window
         if node.tag == "svg":  # a picture inside the picture: it has its own coordinates and cuts what leaves it
             view = [float(n) for n in NUMBER.findall(node.get("viewBox", ""))]
             matrix = combine(matrix, (1, 0, 0, 1, number(node.get("x")), number(node.get("y"))))
@@ -417,14 +459,14 @@ class Picture:
                 matrix = combine(matrix, (1, 0, 0, 1, -view[0], -view[1]))
             clipped = True
         if node.tag == "text":
-            self.add_words(node, matrix, style)
+            self.add_words(node, matrix, style, window)
             return
         if node.tag in ("rect", "circle", "ellipse", "line", "polygon", "polyline", "path"):
             self.add_shape(node, matrix, style, opacity * number(own.get("fill-opacity"), 1.0), clipped)
         for child in node.children():
-            self.collect(child, matrix, style, opacity, clipped)
+            self.collect(child, matrix, style, opacity, clipped, window)
 
-    def add_words(self, node, matrix, style):
+    def add_words(self, node, matrix, style, window):
         middle_line = style.get("dominant-baseline") in ("middle", "central")
         for x, y, runs in lines_of_words(node, style, self.rules):
             text, width = measure(runs)
@@ -440,7 +482,7 @@ class Picture:
             self.words.append(Words(node.line, text, size * scale_of(matrix), width * scale_of(matrix),
                                     [move(matrix, corner) for corner in corners],
                                     move(matrix, (probe_x, (top + bottom) / 2)), matrix,
-                                    (left, top, left + width, bottom)))
+                                    (left, top, left + width, bottom), self.order, window))
 
     def add_shape(self, node, matrix, style, opacity, clipped):
         reach = reach_on_the_picture(node, matrix, self.width, self.height)
@@ -451,7 +493,17 @@ class Picture:
         is_background = (reach[2] - reach[0]) * (reach[3] - reach[1]) >= BACKGROUND_SHARE * self.width * self.height
         if node.tag == "rect" and not is_background and (filled or outlined):
             self.boxes.append(Box(node.line, matrix, number(node.get("x"), 0, self.width), number(node.get("y"), 0, self.height),
-                                  number(node.get("width"), 0, self.width), number(node.get("height"), 0, self.height)))
+                                  number(node.get("width"), 0, self.width), number(node.get("height"), 0, self.height),
+                                  self.order))
+        if filled and opacity >= SOLID_OPACITY and not clipped and not is_background and node.tag in ("rect", "circle", "ellipse"):
+            get, edge = node.get, number(style.get("stroke-width"), 1.0) / 2 if outlined else 0  # the outline hides things too
+            if node.tag == "rect":
+                place = (number(get("x"), 0, self.width) - edge, number(get("y"), 0, self.height) - edge,
+                         number(get("width"), 0, self.width) + 2 * edge, number(get("height"), 0, self.height) + 2 * edge)
+            else:
+                radius = number(get("r"))
+                place = (number(get("cx")), number(get("cy")), number(get("rx"), radius) + edge, number(get("ry"), radius) + edge)
+            self.covers.append(Cover(node.line, node.tag, self.order, undo(matrix), place))
         # Only an outline or a filled rectangle counts as an object. Circles and other shapes with no
         # outline are background blobs, hills and shadows, and those may leave the picture.
         if not clipped and not is_background and (outlined or (node.tag == "rect" and filled)):
@@ -513,16 +565,18 @@ def check_the_words(picture):
         if past > 1:
             problems.append(("ERROR", words.line, "%s runs about %d px off the picture; shorten it or move it" % (quoted, math.ceil(past))))
 
-        # The box these words sit in: the smallest rectangle around the point where they start.
-        boxes = []
+        # The box these words sit in: the last rectangle painted under the point where they start.
+        # Not the smallest one there. A phone lying over a clothes hanger has the hanger's bar under
+        # its screen too, and words on the screen have nothing to do with that bar.
+        under = []
         for box in picture.boxes:
             x, y = move(undo(box.matrix), words.probe)
             tall_enough = box.h * scale_of(box.matrix) >= 0.8 * words.size
-            if box.x <= x <= box.x + box.w and box.y <= y <= box.y + box.h and tall_enough:
-                boxes.append((box.w * box.h * scale_of(box.matrix) ** 2, box))
-        if not boxes:
+            if box.order < words.order and box.x <= x <= box.x + box.w and box.y <= y <= box.y + box.h and tall_enough:
+                under.append(box)
+        if not under:
             continue
-        box = min(boxes, key=lambda pair: pair[0])[1]
+        box = max(under, key=lambda box: box.order)
         in_the_box = [move(undo(box.matrix), corner) for corner in words.corners]
         turn = math.degrees(math.atan2(in_the_box[1][1] - in_the_box[0][1], in_the_box[1][0] - in_the_box[0][0]))
         if abs(turn) > 3:
@@ -541,6 +595,19 @@ def check_the_words(picture):
         if max(box.y - top, bottom - (box.y + box.h)) * scale > 2:
             problems.append(("WARN", words.line, "%s sticks out of the top or bottom of its box (the box on line %d)" % (quoted, box.line)))
 
+    # words that do not show: cut off by a clip path, or under a solid shape that is drawn after them
+    for words in picture.words:
+        letters = words.letters()
+        quoted = '"%s"' % (words.text if len(words.text) <= 24 else words.text[:22] + "...")
+        if words.window and sum(1 for point in letters if not words.window.holds(point)) > HIDDEN_SHARE * len(letters):
+            problems.append(("ERROR", words.line, "%s is partly cut off by the clip path it is under (the rectangle on line %d). "
+                             "Move the words inside that rectangle, or shorten them" % (quoted, words.window.line)))
+        for cover in picture.covers:
+            if cover.order > words.order and sum(1 for point in letters if cover.holds(point)) > HIDDEN_SHARE * len(letters):
+                problems.append(("ERROR", words.line, "%s is partly hidden by the <%s> on line %d, which is drawn after it. "
+                                 "Move the words, or draw them after that shape" % (quoted, cover.tag, cover.line)))
+                break
+
     # the same words twice
     # Rows of a table repeat on purpose and share one font size, so only a repeat in another size counts.
     seen = {}
@@ -556,7 +623,8 @@ def check_the_words(picture):
     for index, first in enumerate(picture.words):
         for second in picture.words[index + 1:]:
             if first.text != second.text and share_that_overlaps(first, second) > 0.25:
-                problems.append(("WARN", second.line, '"%s" lies on top of "%s" (line %d)' % (second.text[:18], first.text[:18], first.line)))
+                problems.append(("ERROR", second.line, '"%s" lies on top of "%s" (line %d), so neither can be read. Move one of them, '
+                                 "or take one away" % (second.text[:18], first.text[:18], first.line)))
     return problems
 
 
@@ -650,7 +718,9 @@ def main(arguments):
         for level, line, message in problems:
             print("  %-5s line %d: %s" % (level, line, message))
         failed = failed or errors > 0
-    print("FAIL: fix every ERROR line, then run this again" if failed else "PASS")
+    # The limit is said here because this line is read after every run, and the rules only once.
+    print("FAIL: fix every ERROR line, then run this again. Three rounds at most: if an ERROR is still here "
+          "after the third, stop, hand the picture over, and quote the lines that are left" if failed else "PASS")
     return 1 if failed else 0
 
 

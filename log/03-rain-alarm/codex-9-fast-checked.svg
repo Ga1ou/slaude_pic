@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">rain_alarm 首圖</title>
+  <desc id="d">Banner: a large table clock showing 4:30 in front of two clothesline racks, a red shirt and a white blouse, with a phone beside them showing a rain alert. Left side has the title and three tags.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1000" height="360" rx="28"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#CFE6DC"/>
+    <circle cx="560" cy="350" r="120" fill="#F8E6B8"/>
+
+    <!-- 晾衣架：第一組（紅色短袖） -->
+    <g transform="translate(652 84) rotate(-3)">
+      <rect x="8" y="6" width="152" height="8" rx="4" fill="#1F3B3A" opacity="0.18"/>
+      <rect x="0" y="0" width="152" height="8" rx="4" fill="#E9B44C" stroke="#1F3B3A" stroke-width="4"/>
+      <line x1="20" y1="8" x2="20" y2="24" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/>
+      <line x1="132" y1="8" x2="132" y2="24" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/>
+      <path d="M52 24 L100 24 L124 82 L106 82 L126 168 L48 168 L26 82 L48 82 Z" fill="#E86A4F" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M62 32 L90 32 L112 80 L42 80 Z" fill="#E9B9A1" opacity="0.55"/>
+      <line x1="48" y1="144" x2="126" y2="144" stroke="#1F3B3A" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+      <path d="M60 34 Q53 60 44 80" stroke="#F7F5EF" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- 晾衣架：第二組（白色背心） -->
+    <g transform="translate(828 84) rotate(3)">
+      <rect x="8" y="6" width="110" height="8" rx="4" fill="#1F3B3A" opacity="0.18"/>
+      <rect x="0" y="0" width="110" height="8" rx="4" fill="#E9B44C" stroke="#1F3B3A" stroke-width="4"/>
+      <line x1="18" y1="8" x2="18" y2="22" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/>
+      <line x1="92" y1="8" x2="92" y2="22" stroke="#1F3B3A" stroke-width="3" stroke-linecap="round"/>
+      <path d="M38 22 L72 22 L96 78 L82 78 L96 158 L14 158 L28 78 L14 78 Z" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <line x1="35" y1="118" x2="75" y2="118" stroke="#D6E8EE" stroke-width="6" stroke-linecap="round"/>
+      <line x1="30" y1="136" x2="80" y2="136" stroke="#D6E8EE" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="55" cy="60" r="6" fill="#D6E8EE"/>
+    </g>
+
+    <!-- 配角：手機，螢幕顯示下雨提醒 -->
+    <g transform="translate(924 266) rotate(6)">
+      <rect x="-38" y="-82" width="88" height="176" rx="14" fill="#1F3B3A" opacity="0.18"/>
+      <rect x="-44" y="-88" width="88" height="176" rx="14" fill="#1F3B3A"/>
+      <rect x="-37" y="-81" width="74" height="162" rx="9" fill="#FFFFFF"/>
+      <rect x="-8" y="-78" width="16" height="4" rx="2" fill="#5E7472"/>
+      <circle cx="0" cy="-52" r="15" fill="#E9B44C"/>
+      <path d="M0 -62 C 1.5 -59.5, 3 -58, 3 -56.5 A3 3 0 1 1 -3 -56.5 C -3 -58, -1.5 -59.5, 0 -62 Z" fill="#E86A4F"/>
+      <g fill="#4E8FA8"><circle cx="-22" cy="-6" r="2"/><circle cx="0" cy="-6" r="2"/><circle cx="22" cy="-6" r="2"/></g>
+      <text x="0" y="-2" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#E86A4F">快下雨了</text>
+      <text x="0" y="18" text-anchor="middle" class="sans" font-size="12" fill="#5E7472">16:50 有雨</text>
+    </g>
+
+    <!-- 主角：桌上的小時鐘，指標 4 點 30 分 -->
+    <g transform="translate(790 186) rotate(-6)">
+      <circle cx="8" cy="10" r="76" fill="#1F3B3A" opacity="0.18"/>
+      <circle cx="0" cy="0" r="76" fill="#FFFFFF"/>
+      <g fill="#1F3B3A">
+        <rect x="-2" y="-68" width="4" height="12" rx="2"/>
+        <rect x="-2" y="56" width="4" height="12" rx="2"/>
+        <rect x="-68" y="-2" width="12" height="4" rx="2"/>
+        <rect x="56" y="-2" width="12" height="4" rx="2"/>
+        <rect x="44" y="-48" width="4" height="9" rx="2" transform="rotate(45 46 -43)"/>
+        <rect x="-48" y="-48" width="4" height="9" rx="2" transform="rotate(-45 -46 -43)"/>
+        <rect x="44" y="39" width="4" height="9" rx="2" transform="rotate(-45 46 43)"/>
+        <rect x="-48" y="39" width="4" height="9" rx="2" transform="rotate(45 -46 43)"/>
+      </g>
+      <g class="sans" font-size="15" font-weight="700" fill="#1F3B3A" text-anchor="middle">
+        <text x="0" y="-40">12</text>
+        <text x="40" y="5">3</text>
+        <text x="0" y="50">6</text>
+        <text x="-40" y="5">9</text>
+      </g>
+      <text x="26" y="-22" class="sans" font-size="12" fill="#5E7472">4:30</text>
+      <line x1="0" y1="4" x2="0" y2="-32" stroke="#1F3B3A" stroke-width="6" stroke-linecap="round"/>
+      <line x1="0" y1="4" x2="21" y2="-21" stroke="#1F3B3A" stroke-width="4" stroke-linecap="round"/>
+      <line x1="0" y1="4" x2="4" y2="44" stroke="#E86A4F" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="0" cy="0" r="5" fill="#E86A4F"/>
+      <circle cx="0" cy="0" r="92" fill="none" stroke="#1F3B3A" stroke-width="4"/>
+      <rect x="-58" y="62" width="14" height="20" rx="4" fill="#E9B44C" stroke="#1F3B3A" stroke-width="3" transform="rotate(-22 -51 72)"/>
+      <rect x="44" y="62" width="14" height="20" rx="4" fill="#E9B44C" stroke="#1F3B3A" stroke-width="3" transform="rotate(22 51 72)"/>
+    </g>
+
+    <!-- 左邊的文字 -->
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">RAIN ALARM</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">下雨前提醒</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">快下雨時，手機會響</text>
+    <g class="sans" font-size="15" font-weight="600">
+      <rect x="64" y="234" width="126" height="34" rx="17" fill="#F6DCD2"/>
+      <text x="127" y="256" text-anchor="middle" fill="#1F3B3A">提前半小時</text>
+      <rect x="202" y="234" width="110" height="34" rx="17" fill="#CFE6DC"/>
+      <text x="257" y="256" text-anchor="middle" fill="#1F3B3A">手機會響</text>
+      <rect x="324" y="234" width="140" height="34" rx="17" fill="#D6E8EE"/>
+      <text x="394" y="256" text-anchor="middle" fill="#1F3B3A">不用一直看天</text>
+    </g>
+  </g>
+</svg>

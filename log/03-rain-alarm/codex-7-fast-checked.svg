@@ -1,0 +1,106 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="t d">
+  <title id="t">rain_alarm 首圖</title>
+  <desc id="d">Banner: a rain sensor box with a raindrop forming on its dome, a blue shirt hanging on a clothesline behind it, and a phone in the corner showing a rain alert that arrives half an hour ahead.</desc>
+  <defs>
+    <clipPath id="card"><rect width="1000" height="360" rx="28"/></clipPath>
+    <clipPath id="screen"><rect x="-1" y="-1" width="96" height="184" rx="9"/></clipPath>
+    <style>
+      .serif { font-family: Georgia, 'Noto Serif TC', 'Noto Serif CJK TC', 'Songti TC', 'PMingLiU', serif; }
+      .sans  { font-family: 'Helvetica Neue', Helvetica, Arial, 'Noto Sans TC', 'Noto Sans CJK TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1000" height="360" fill="#F7F5EF"/>
+    <circle cx="860" cy="70" r="170" fill="#CFE6DC"/>
+    <circle cx="520" cy="378" r="140" fill="#F8E6B8"/>
+
+    <!-- companion: a shirt hanging on the line, drawn first so it sits behind the main object -->
+    <g stroke="#1F3B3A" stroke-width="3.5" stroke-linecap="round" fill="none">
+      <path d="M20 50 Q 300 66, 700 26"/>
+      <path d="M20 84 Q 300 100, 700 60"/>
+    </g>
+    <g transform="translate(852 72) rotate(4)">
+      <rect x="-40" y="6" width="40" height="14" rx="6" fill="#1F3B3A" opacity="0.18" transform="translate(7 9)"/>
+      <rect x="-40" y="-12" width="44" height="15" rx="5" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="3.5"/>
+      <rect x="4" y="-9" width="12" height="15" rx="2" fill="#F7F5EF" stroke="#1F3B3A" stroke-width="2.5"/>
+      <path d="M-2 4 L-78 46 Q-84 50 -80 56 L-64 84 L-48 74 L-36 104 L36 104 L48 74 L64 84 L80 56 Q84 50 78 46 L2 4 Q0 12 -2 4 Z" fill="#1F3B3A" opacity="0.18" transform="translate(6 8)"/>
+      <path d="M0 4 L-82 46 Q-88 50 -84 56 L-66 86 L-46 76 L-36 106 L36 106 L46 76 L66 86 L84 56 Q88 50 82 46 L0 4 Z" fill="#4E8FA8" stroke="#1F3B3A" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M0 4 L-20 16 L-10 52 Q0 60 10 52 L20 16 Z" fill="#F7F5EF" stroke="#1F3B3A" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M-34 38 L-22 54 M34 38 L22 54" stroke="#1F3B3A" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="-34" cy="38" r="2.5" fill="#F7F5EF" stroke="#1F3B3A" stroke-width="1.5"/>
+      <circle cx="34" cy="38" r="2.5" fill="#F7F5EF" stroke="#1F3B3A" stroke-width="1.5"/>
+      <path d="M-30 84 Q-20 82 -12 86" stroke="#F7F5EF" stroke-width="3" opacity="0.5" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- main object: the rain sensor box, drawn around (0,0) and moved into place -->
+    <g transform="translate(724 171) rotate(-5)">
+      <rect x="-92" y="-98" width="184" height="206" rx="22" fill="#1F3B3A" opacity="0.18" transform="translate(9 10)"/>
+      <rect x="-92" y="-98" width="184" height="206" rx="22" fill="#F6DCD2" stroke="#1F3B3A" stroke-width="4.5"/>
+      <rect x="-88" y="-94" width="176" height="13" rx="6" fill="#CFE6DC"/>
+      <path d="M-30 -98 C -30 -124, -22 -136, 0 -136 C 22 -136, 30 -124, 30 -98 Z" fill="#D6E8EE" stroke="#1F3B3A" stroke-width="4.5" stroke-linejoin="round"/>
+      <path d="M-18 -112 C -16 -121, -11 -126, -4 -127" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.85"/>
+      <path d="M0 -126 C 6 -118, 8 -113, 8 -109 A 8 8 0 1 1 -8 -109 C -8 -113, -6 -118, 0 -126 Z" fill="#4E8FA8" stroke="#1F3B3A" stroke-width="2.5"/>
+      <circle cx="-2.5" cy="-113" r="2" fill="#FFFFFF" opacity="0.7"/>
+      <g stroke="#5E7472" stroke-width="1.5" stroke-linecap="round">
+        <line x1="-12" y1="-76" x2="-4" y2="-66"/>
+        <line x1="-2" y1="-79" x2="7" y2="-65"/>
+        <line x1="10" y1="-76" x2="16" y2="-68"/>
+      </g>
+      <g stroke="#E86A4F" stroke-width="2" stroke-linecap="round" fill="none">
+        <path d="M-10 -58 L-8 -54"/>
+        <path d="M2 -58 L4 -54"/>
+        <path d="M14 -58 L16 -54"/>
+      </g>
+      <rect x="-58" y="-34" width="72" height="50" rx="9" fill="#1F3B3A"/>
+      <text x="-22" y="-2" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#CFE6DC">90%</text>
+      <circle cx="44" cy="-8" r="7" fill="#E9B44C" stroke="#1F3B3A" stroke-width="2.5"/>
+      <text x="44" y="14" text-anchor="middle" class="sans" font-size="12" fill="#5E7472">濕</text>
+      <g fill="#1F3B3A" opacity="0.35">
+        <circle cx="-72" cy="8" r="3"/><circle cx="-72" cy="22" r="3"/><circle cx="-72" cy="36" r="3"/>
+        <circle cx="72" cy="8" r="3"/><circle cx="72" cy="22" r="3"/><circle cx="72" cy="36" r="3"/>
+      </g>
+      <rect x="-62" y="36" width="124" height="30" rx="8" fill="#FFFFFF" stroke="#1F3B3A" stroke-width="3"/>
+      <text x="0" y="56" text-anchor="middle" class="serif" font-size="15" font-weight="700" fill="#1F3B3A">下雨感測器</text>
+      <rect x="-60" y="82" width="12" height="14" rx="3" fill="#5E7472" stroke="#1F3B3A" stroke-width="2"/>
+      <rect x="-38" y="82" width="12" height="14" rx="3" fill="#5E7472" stroke="#1F3B3A" stroke-width="2"/>
+      <circle cx="46" cy="88" r="5" fill="#3E8E7E" stroke="#1F3B3A" stroke-width="2"/>
+    </g>
+
+    <!-- companion: a phone propped at the bench, showing the alert arriving -->
+    <g transform="translate(630 246) rotate(-6)">
+      <rect x="-52" y="-106" width="104" height="196" rx="16" fill="#1F3B3A" opacity="0.18" transform="translate(6 8)"/>
+      <rect x="-52" y="-106" width="104" height="196" rx="16" fill="#1F3B3A" stroke="#1F3B3A" stroke-width="4"/>
+      <rect x="-45" y="-95" width="90" height="174" rx="10" fill="#F7F5EF"/>
+      <g clip-path="url(#screen)">
+        <rect x="-45" y="-95" width="90" height="24" fill="#E86A4F"/>
+        <text x="0" y="-79" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#FFFFFF">8:12</text>
+        <path d="M0 -59 C 6 -51, 8 -46, 8 -42 A 8 8 0 1 1 -8 -42 C -8 -46, -6 -51, 0 -59 Z" fill="#4E8FA8" stroke="#1F3B3A" stroke-width="2"/>
+        <text x="0" y="-19" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#E86A4F">30 分鐘後</text>
+        <text x="0" y="-2" text-anchor="middle" class="sans" font-size="12" fill="#1F3B3A">會下雨</text>
+        <path d="M-18 10 H18" stroke="#5E7472" stroke-width="1.5" stroke-linecap="round"/>
+        <text x="0" y="25" text-anchor="middle" class="sans" font-size="12" fill="#5E7472">快去收衣服</text>
+        <rect x="-28" y="36" width="56" height="20" rx="10" fill="#CFE6DC"/>
+        <text x="0" y="50" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#1F3B3A">提醒我</text>
+      </g>
+      <path d="M-14 -101 H14" stroke="#5E7472" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="0" cy="94" r="4" fill="#5E7472"/>
+    </g>
+
+    <!-- text side -->
+    <text x="64" y="104" class="sans" font-size="15" font-weight="700" letter-spacing="3" fill="#E86A4F">RAIN ALARM</text>
+    <text x="62" y="166" class="serif" font-size="50" font-weight="700" fill="#1F3B3A">rain_alarm</text>
+    <text x="64" y="206" class="sans" font-size="21" fill="#5E7472">快下雨時，手機會響</text>
+    <g class="sans" font-size="15" font-weight="600">
+      <rect x="64" y="234" width="110" height="34" rx="17" fill="#CFE6DC"/>
+      <text x="119" y="256" text-anchor="middle" fill="#1F3B3A">提前半小時</text>
+      <rect x="186" y="234" width="96" height="34" rx="17" fill="#D6E8EE"/>
+      <text x="234" y="256" text-anchor="middle" fill="#1F3B3A">手機會響</text>
+      <rect x="294" y="234" width="126" height="34" rx="17" fill="#F6DCD2"/>
+      <text x="357" y="256" text-anchor="middle" fill="#1F3B3A">不用一直看天</text>
+    </g>
+  </g>
+</svg>
+
+
+
+
